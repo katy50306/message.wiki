@@ -4,5 +4,5 @@
 簡單來說就是可以透過某種方式(軟體、瀏覽器等)  
 不用上站即可得知本站更新了什麼項目  
 本站的feed位置為 https://kat-ani.win/rss.xml  
-目前首頁的「最近更新」也是擷取RSS內容處理而成，惟因伺服器關係最慢延遲一小時顯示（[來源:caching部分](http://feedrapp.info/#caching-section)）  
+目前首頁的「最近更新」也是擷取RSS內容處理而成  
 因此還是建議使用RSS訂閱獲取本站更新情形 
